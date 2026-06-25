@@ -1,0 +1,7 @@
+*.o
+*.so
+*.exe
+__pycache__/
+*.py[cod]
+.vscode/
+.idea/
